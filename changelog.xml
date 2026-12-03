@@ -3,11 +3,10 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.9</version>
+    <version>1.1.10</version>
     <addition>
-      <item>**Afmelden voor een les** kan nu ook bij *Lessen en presentie* (per les in je eigen groep, zolang de les nog niet begonnen is), niet alleen in het overzicht en *Mijn agenda*. De knop heet nu *Ik kan niet bij deze les aanwezig zijn*.</item>
-      <item>**E-mailwachtrij** (backend): knop *Nu versturen*, en een waarschuwing als de geplande taak *Clubbeheer e-mail en wachtlijst* niet aanstaat of het afgelopen uur niet heeft gedraaid. Zonder die taak blijven mails op *In wachtrij* staan.</item>
-      <item>De uitnodiging voor een instructeur (*Account aanmaken en uitnodigen*) wordt meteen verstuurd in plaats van via de wachtrij.</item>
+      <item>Nieuw WebSpinner-logo: onder het backend-dashboard en de handleiding staat nu de versie van Clubbeheer met "Ontwikkeld door" en het logo.</item>
+      <item>Werkwijze-document: logo op het voorblad; de checklist voor de livegang bevat nu wat de club moet aanleveren, waaronder de verhuiscode van de domeinnaam en alle e-mailadressen met wachtwoord voor het overzetten van de mail. De technische taken van de websitebeheerder staan in een aparte takenlijst.</item>
     </addition>
   </changelog>
 </changelogs>
