@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>pkg_clubbeheer</element>
+    <type>package</type>
+    <version>1.1.4</version>
+    <addition>
+      <item>Datumvelden bij de inentingen zien er op iPhone en iPad nu hetzelfde uit als de geboortedatum: links uitgelijnd, volle breedte en ook leeg even hoog (iOS liet lege datumvelden inklappen en zette de datum in het midden).</item>
+      <item>Op de kaart van de hond staat de geboortedatum als 15-01-2024 in plaats van 2024-01-15.</item>
+    </addition>
+  </changelog>
+</changelogs>
