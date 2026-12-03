@@ -3,9 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.6</version>
+    <version>1.1.7</version>
     <addition>
-      <item>Opent een instructeur de lessen of deelnemers van een groep die niet van hem of haar is (bijvoorbeeld met een link die eerder als beheerder in dezelfde browser was geopend), dan volgt nu de melding *Je hebt geen toegang tot deze lesgroep.* en gaat de instructeur naar de eigen startpagina, in plaats van naar de foutpagina *Deze pagina kon niet worden geladen*. Een gast gaat naar het inloggen.</item>
+      <item>**Backend, cursist bewerken**: onder de gegevens staan nu de *Inschrijvingen* van de cursist (cursus, startmoment, hond, status, betaling, bedrag, datum en een eventuele opmerking) en de *Honden*. Met *Bekijk bij Inschrijvingen* open je de inschrijvingenlijst gefilterd op deze cursist; een hond opent met één klik.</item>
     </addition>
   </changelog>
 </changelogs>
