@@ -3,13 +3,18 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.12</version>
+    <version>1.1.13</version>
     <addition>
-      <item>**Ingelogd blijven werkt nu betrouwbaar**, ook in de app op het beginscherm van iPad en iPhone. Clubbeheer zet een eigen cookie dat 180 dagen geldig blijft. Joomla's eigen "Onthoud mij" logde je uit als er twee verzoeken tegelijk kwamen (app, achtergrondservice, tweede tabblad) of na een iOS-update. Uitloggen wist het cookie; niet voor Super Users.</item>
-      <item>**Menu met icoontjes**: één rij, op de telefoon een tabbalk met icoon en korte naam. Taal en uitloggen staan apart. Instructeurs zien Overzicht, Mijn agenda, Mijn profiel, (Beheer) en Help; de tweede menurij is weg.</item>
-      <item>**Mijn profiel** voor beheerders en instructeurs zonder ledenprofiel: nette kaart in plaats van "dossier wordt klaargemaakt".</item>
-      <item>**Beheerdashboard**: nieuw blok *Instellingen* (e-mail beheerder en penningmeester, contactgegevens, lidmaatschap); *Volledig beheer openen* alleen voor de Super User; onderdelenbalk en takenlijst met icoontjes, op de telefoon een schuifbare tabbalk.</item>
-      <item>Minder witruimte boven het menu.</item>
+      <item>**Nieuwsbrief versturen werkt** ook als het nieuwsbrief-websiteadres leeg is. Na versturen staat de uitkomst in het blok Nieuwsbrief zelf, met een label per nieuwsbrief (Concept, Wordt verstuurd, Verstuurd aan N ontvangers) en de echte foutmelding als iets misgaat.</item>
+      <item>**Eén nieuwsbrief per e-mailadres**, ook voor wie lid én cursist is.</item>
+      <item>**Mails gaan ook zonder geplande taak de deur uit**: na een paginabezoek worden er hooguit eens per minuut 10 verstuurd.</item>
+      <item>**Leeftijdscontrole** bij inschrijven: de leeftijd van de hond op de startdatum moet binnen de grenzen van de cursus vallen (bijv. puppy 8–16 weken). Het formulier toont de grens en een link om een andere hond toe te voegen.</item>
+      <item>**Terug naar je cursus**: wie bij een cursus begon, komt na het invullen van de gegevens of het toevoegen van een nieuwe hond direct terug op die inschrijving.</item>
+      <item>**Openstaande betalingen** op Mijn KCF tellen ook na een mislukte of geannuleerde Mollie-betaling.</item>
+      <item>**Mijn profiel voor instructeurs en beheerders**: gegevens bekijken en wijzigen.</item>
+      <item>**Help** toont alleen de onderdelen die bij je rol horen.</item>
+      <item>Eigen welkomstteksten gelden alleen in het Nederlands; in het Engels en Fries verschijnt de vertaling.</item>
+      <item>Uitklapblokjes bij deelnemers (Notities, Verplaatsen, Uitschrijven) zijn in hun geheel klikbaar.</item>
     </addition>
   </changelog>
 </changelogs>
