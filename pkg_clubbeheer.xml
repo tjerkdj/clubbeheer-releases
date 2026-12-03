@@ -5,13 +5,13 @@
     <description>Clubbeheer: ledenportaal, cursussen, instructeurs en lesplanning.</description>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.11</version>
+    <version>1.1.12</version>
     <client>site</client>
-    <infourl title="Clubbeheer 1.1.11">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/v1.1.11</infourl>
+    <infourl title="Clubbeheer 1.1.12">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/v1.1.12</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubbeheer-1.1.11.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubbeheer-1.1.12.zip</downloadurl>
     </downloads>
-    <sha512>40408ece6392e705a54ab79445e342489a97cfdc73e6c5895ecacf38da1f8e311fc79e7de8674a171a5fada47153d9d74135314fddfc241cd807281f79e3f129</sha512>
+    <sha512>4ca085064ae5661c3898ea288d950f3a66a71993d23098500d5bf6487c7bd2d287ea7355a422b18dc07e2063c5b47959fec1d01898aeca472e65cfd561405323</sha512>
     <changelogurl>https://webspinnerdesign.nl/componenten/changelog.xml</changelogurl>
     <tags><tag>stable</tag></tags>
     <maintainer>Webspinner Internet Service</maintainer>

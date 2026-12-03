@@ -3,14 +3,13 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.11</version>
+    <version>1.1.12</version>
     <addition>
-      <item>**Betaalbewijs (pdf) in huisstijl**: kopbalk met clublogo, nette tabellen voor inschrijving en bedragen, totaalbalk, label *Betaald* en een footer met adres, telefoon, e-mail en website. Logo, kleur en gegevens komen uit *Opties → Opmaak* (e-mail).</item>
-      <item>**Nieuwsbrief echt versturen** vanuit het beheerdashboard: *Nu versturen* verstuurt direct (in porties van 40), met *Verder versturen* voor de rest en de voortgang per nieuwsbrief.</item>
-      <item>**Vakanties en feestdagen** beheren op de website (beheerdashboard): toevoegen, wijzigen, verwijderen en Nederlandse feestdagen van een jaar toevoegen. Geen backend meer nodig.</item>
-      <item>**Groepen en lessen** op het beheerdashboard: eerst 5, met *Meer laden*.</item>
-      <item>**Menu voor instructeurs en beheerders** opgeschoond: *Mijn profiel* (of *Mijn profiel en honden* als er honden zijn), *Mijn wachtlijst* alleen als je op een wachtlijst staat, geen tabblad *Nieuwsbrief* meer: de nieuwsbrief aan/uit staat nu als blok op *Mijn profiel*.</item>
-      <item>**Mijn KCF**: de blokken *Mijn honden*, *Inschrijvingen* en *Openstaande betalingen* zijn in hun geheel klikbaar; *Hoe doe ik dat?* en *Meer* zijn duidelijke uitklaplinks.</item>
+      <item>**Ingelogd blijven werkt nu betrouwbaar**, ook in de app op het beginscherm van iPad en iPhone. Clubbeheer zet een eigen cookie dat 180 dagen geldig blijft. Joomla's eigen "Onthoud mij" logde je uit als er twee verzoeken tegelijk kwamen (app, achtergrondservice, tweede tabblad) of na een iOS-update. Uitloggen wist het cookie; niet voor Super Users.</item>
+      <item>**Menu met icoontjes**: één rij, op de telefoon een tabbalk met icoon en korte naam. Taal en uitloggen staan apart. Instructeurs zien Overzicht, Mijn agenda, Mijn profiel, (Beheer) en Help; de tweede menurij is weg.</item>
+      <item>**Mijn profiel** voor beheerders en instructeurs zonder ledenprofiel: nette kaart in plaats van "dossier wordt klaargemaakt".</item>
+      <item>**Beheerdashboard**: nieuw blok *Instellingen* (e-mail beheerder en penningmeester, contactgegevens, lidmaatschap); *Volledig beheer openen* alleen voor de Super User; onderdelenbalk en takenlijst met icoontjes, op de telefoon een schuifbare tabbalk.</item>
+      <item>Minder witruimte boven het menu.</item>
     </addition>
   </changelog>
 </changelogs>
