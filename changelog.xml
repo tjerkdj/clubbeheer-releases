@@ -3,10 +3,14 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.10</version>
+    <version>1.1.11</version>
     <addition>
-      <item>Nieuw WebSpinner-logo: onder het backend-dashboard en de handleiding staat nu de versie van Clubbeheer met "Ontwikkeld door" en het logo.</item>
-      <item>Werkwijze-document: logo op het voorblad; de checklist voor de livegang bevat nu wat de club moet aanleveren, waaronder de verhuiscode van de domeinnaam en alle e-mailadressen met wachtwoord voor het overzetten van de mail. De technische taken van de websitebeheerder staan in een aparte takenlijst.</item>
+      <item>**Betaalbewijs (pdf) in huisstijl**: kopbalk met clublogo, nette tabellen voor inschrijving en bedragen, totaalbalk, label *Betaald* en een footer met adres, telefoon, e-mail en website. Logo, kleur en gegevens komen uit *Opties → Opmaak* (e-mail).</item>
+      <item>**Nieuwsbrief echt versturen** vanuit het beheerdashboard: *Nu versturen* verstuurt direct (in porties van 40), met *Verder versturen* voor de rest en de voortgang per nieuwsbrief.</item>
+      <item>**Vakanties en feestdagen** beheren op de website (beheerdashboard): toevoegen, wijzigen, verwijderen en Nederlandse feestdagen van een jaar toevoegen. Geen backend meer nodig.</item>
+      <item>**Groepen en lessen** op het beheerdashboard: eerst 5, met *Meer laden*.</item>
+      <item>**Menu voor instructeurs en beheerders** opgeschoond: *Mijn profiel* (of *Mijn profiel en honden* als er honden zijn), *Mijn wachtlijst* alleen als je op een wachtlijst staat, geen tabblad *Nieuwsbrief* meer: de nieuwsbrief aan/uit staat nu als blok op *Mijn profiel*.</item>
+      <item>**Mijn KCF**: de blokken *Mijn honden*, *Inschrijvingen* en *Openstaande betalingen* zijn in hun geheel klikbaar; *Hoe doe ik dat?* en *Meer* zijn duidelijke uitklaplinks.</item>
     </addition>
   </changelog>
 </changelogs>
