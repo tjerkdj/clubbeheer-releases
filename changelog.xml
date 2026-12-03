@@ -3,9 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.14</version>
+    <version>1.1.15</version>
     <addition>
-      <item>**Beter vindbaar in zoekmachines en AI-assistenten** (plugin System – Clubbeheer voor YOOtheme 1.3.6):</item>
+      <item>**Help voor instructeurs** is nu een harmonica, net als het helpcentrum: tik op een onderdeel om het open te klappen. Een link naar een onderdeel (bijvoorbeeld #help-3) opent dat onderdeel meteen. Het losse "&gt;"-teken boven aan de pagina is weg.</item>
     </addition>
   </changelog>
 </changelogs>
