@@ -3,13 +3,11 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.8</version>
+    <version>1.1.9</version>
     <addition>
-      <item>**Mijn inschrijvingen**: in het overzicht van Mijn KCF staat een lijst met je inschrijvingen (cursus, hond, groep, start, betaalstatus en bedrag). De kaarten *Inschrijvingen* en *Betalingen* zijn nu klikbaar en springen naar die lijst; per inschrijving opent *Betaalinformatie* of *Betaling ontvangen*.</item>
-      <item>**Betaalbewijs (pdf)** bij elke betaalde inschrijving: in het overzicht, op de betaalpagina en bij *Mijn profiel en honden*. Met cursusgeld, lidmaatschap, totaal, betaaldatum, betaalwijze en kenmerk. Alleen voor het lid zelf en beheerders.</item>
-      <item>**Bestand bij een notitie**: instructeurs kunnen bij een notitie over een hond één bestand toevoegen: een foto (ook HEIC, wordt op het toestel verkleind), een filmpje van de telefoon (tot 100 MB, of minder als de server dat beperkt), een pdf of een document (Word, Excel, OpenDocument, tekst; tot 10 MB). Tekst is dan niet verplicht. Bestanden staan in de afgeschermde map en zijn alleen te openen door de instructeur van de groep, beheerders en, als de notitie zichtbaar is voor de eigenaar, het lid zelf. Foto's en filmpjes worden direct getoond.</item>
-      <item>Betaalblokjes in de deelnemerslijst (Betaald, Open e.d.) waren onleesbaar in het YOOtheme-thema; ze hebben nu eigen kleuren.</item>
-      <item>Taalkeuze toont *Nederlands* ook als de inhoudstaal in Joomla de titel *Dutch (nl-NL)* heeft.</item>
+      <item>**Afmelden voor een les** kan nu ook bij *Lessen en presentie* (per les in je eigen groep, zolang de les nog niet begonnen is), niet alleen in het overzicht en *Mijn agenda*. De knop heet nu *Ik kan niet bij deze les aanwezig zijn*.</item>
+      <item>**E-mailwachtrij** (backend): knop *Nu versturen*, en een waarschuwing als de geplande taak *Clubbeheer e-mail en wachtlijst* niet aanstaat of het afgelopen uur niet heeft gedraaid. Zonder die taak blijven mails op *In wachtrij* staan.</item>
+      <item>De uitnodiging voor een instructeur (*Account aanmaken en uitnodigen*) wordt meteen verstuurd in plaats van via de wachtrij.</item>
     </addition>
   </changelog>
 </changelogs>
