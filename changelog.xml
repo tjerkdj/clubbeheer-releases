@@ -3,11 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.16</version>
+    <version>1.1.17</version>
     <addition>
-      <item>**Demogegevens voor een presentatie** (Clubbeheer → Demogegevens, alleen voor Super Users): één knop vult de site met fictieve leden, honden en inschrijvingen in de bestaande groepen (betaald en nog te betalen), twee lopende groepen met vandaag les, presentie en notities, een volle groep met wachtlijst, een afmelding van een instructeur, een concept-nieuwsbrief en twee demo-accounts met wachtwoord (lid en instructeur). Elke cursus krijgt een eigen kleur en groepen zonder instructeur krijgen er een. Er gaan geen mails of meldingen naar buiten (adressen op .test, herinneringen uit). **Demogegevens verwijderen** draait alles precies terug; de cursuskleuren mogen blijven staan. De oude demo (aparte demovereniging) is vervallen.</item>
-      <item>**Uitlijning op de website**: YOOtheme laadt geen Bootstrap, waardoor rijen, kolommen, marges en knoppen in de Clubbeheer-schermen (onder andere de inlogpagina) rommelig stonden. Clubbeheer heeft die hulpklassen nu zelf, alleen binnen de eigen schermen.</item>
-      <item>Beheerdashboard: ontbrekende pictogrammen bij Honden, Vakanties en sluitingen en Afmeldingen instructeurs, zodat de lijsten weer netjes uitlijnen.</item>
+      <item>**Zet de app op je beginscherm**: op telefoon en tablet verschijnt op de Mijn KCF-pagina's (inloggen, Mijn KCF, instructeursportaal, Beheer) na een paar seconden onderaan een balk met het app-icoon. Android: knop Installeren. iPhone/iPad: knop Hoe? met de stappen in Safari. Niet op de computer en niet als de app al op het beginscherm staat; na sluiten 90 dagen niet meer. Alleen als "Mijn KCF als app" aanstaat.</item>
     </addition>
   </changelog>
 </changelogs>
