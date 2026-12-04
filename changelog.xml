@@ -3,9 +3,11 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.15</version>
+    <version>1.1.16</version>
     <addition>
-      <item>**Help voor instructeurs** is nu een harmonica, net als het helpcentrum: tik op een onderdeel om het open te klappen. Een link naar een onderdeel (bijvoorbeeld #help-3) opent dat onderdeel meteen. Het losse "&gt;"-teken boven aan de pagina is weg.</item>
+      <item>**Demogegevens voor een presentatie** (Clubbeheer → Demogegevens, alleen voor Super Users): één knop vult de site met fictieve leden, honden en inschrijvingen in de bestaande groepen (betaald en nog te betalen), twee lopende groepen met vandaag les, presentie en notities, een volle groep met wachtlijst, een afmelding van een instructeur, een concept-nieuwsbrief en twee demo-accounts met wachtwoord (lid en instructeur). Elke cursus krijgt een eigen kleur en groepen zonder instructeur krijgen er een. Er gaan geen mails of meldingen naar buiten (adressen op .test, herinneringen uit). **Demogegevens verwijderen** draait alles precies terug; de cursuskleuren mogen blijven staan. De oude demo (aparte demovereniging) is vervallen.</item>
+      <item>**Uitlijning op de website**: YOOtheme laadt geen Bootstrap, waardoor rijen, kolommen, marges en knoppen in de Clubbeheer-schermen (onder andere de inlogpagina) rommelig stonden. Clubbeheer heeft die hulpklassen nu zelf, alleen binnen de eigen schermen.</item>
+      <item>Beheerdashboard: ontbrekende pictogrammen bij Honden, Vakanties en sluitingen en Afmeldingen instructeurs, zodat de lijsten weer netjes uitlijnen.</item>
     </addition>
   </changelog>
 </changelogs>
