@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.6.1",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.6.1.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.6.1",
+  "version": "0.6.2",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.6.2.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.6.2",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-04",
-  "changelog": "<h4>0.6.1</h4><ul><li>SEO-controle van de hele site: gereedschap seo_audit (alle gepubliceerde pagina's, homepage en menu eerst, ook dubbele titels/beschrijvingen) en knop \"SEO-controle hele site\" op het startscherm; daarna één voorstel per pagina, hooguit 10 per opdracht</li><li>Canonical- en hreflang-controle van de 10 belangrijkste pagina's per controle, met sitebrede meldingen (Joomla: Sitedomein in Systeem - SEF; WordPress: zoekmachines ontmoedigen)</li><li>Doorverwijzing (301) bij een gewijzigde URL-naam: automatisch bij doorvoeren, weg bij terugzetten (Joomla: Systeem - Omleidingen; WordPress: eigen doorverwijzing bij een 404)</li><li>SEO-controle meldt ook kapotte links en afbeeldingen, verouderde inhoud en pagina's zonder interne links; nieuwe berichten krijgen 1-3 interne links</li><li>Maandelijkse SEO-controle: overzicht per mail (gratis) of ook voorstellen klaarzetten; Joomla via een geplande taak (nieuwe plugin Taak - Webspinner Assistent), WordPress via WP-Cron</li></ul>"
+  "changelog": "<h4>0.6.2</h4><ul><li>XML-sitemap: Joomla maakt met de nieuwe optie \"XML-sitemap maken\" zelf sitemap.xml (alle openbare menu-items en artikelen, zonder niet indexeren), bijgewerkt na elke wijziging en dagelijks, en zet de regel in robots.txt; een sitemap van een andere extensie blijft staan. WordPress gebruikt zijn eigen sitemap; pagina's die de assistent op niet indexeren zette, blijven daar nu uit</li><li>SEO-controle meldt als er geen sitemap is of als die niet in robots.txt staat</li></ul>"
 }
