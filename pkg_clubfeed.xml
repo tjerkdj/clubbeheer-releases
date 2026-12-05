@@ -5,13 +5,13 @@
     <description>ClubFeed: berichten van Facebook en Instagram op de site, als YOOtheme Pro-bron en desgewenst als nieuwsbericht.</description>
     <element>pkg_clubfeed</element>
     <type>package</type>
-    <version>0.2.0</version>
+    <version>0.3.0</version>
     <client>site</client>
-    <infourl title="ClubFeed 0.2.0">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/clubfeed-v0.2.0</infourl>
+    <infourl title="ClubFeed 0.3.0">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/clubfeed-v0.3.0</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubfeed-0.2.0.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubfeed-0.3.0.zip</downloadurl>
     </downloads>
-    <sha512>7c6dc9163382197615e368633ae02b86529b163729f3aea670eca6357a9a4cb3e53cc04d6595d3abf8a6a5d6d99562565c4820b0958e0ec9a7a9953d85a55d19</sha512>
+    <sha512>945e42790469b4c19859dc74a2f674ca09bcd56f394a47a78bc5980e84e92c3fd9aafeb1ab4c2a98dd834a4453ae0ed285624b037396a3fca423b14f0aca4f2a</sha512>
     <tags><tag>stable</tag></tags>
     <maintainer>Webspinner Internet Service</maintainer>
     <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>
