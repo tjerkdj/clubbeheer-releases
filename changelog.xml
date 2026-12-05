@@ -3,9 +3,11 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.17</version>
+    <version>1.1.18</version>
     <addition>
-      <item>**Zet de app op je beginscherm**: op telefoon en tablet verschijnt op de Mijn KCF-pagina's (inloggen, Mijn KCF, instructeursportaal, Beheer) na een paar seconden onderaan een balk met het app-icoon. Android: knop Installeren. iPhone/iPad: knop Hoe? met de stappen in Safari. Niet op de computer en niet als de app al op het beginscherm staat; na sluiten 90 dagen niet meer. Alleen als "Mijn KCF als app" aanstaat.</item>
+      <item>**Veiliger demo-accounts**: de demo-accounts krijgen een sterk wachtwoord (een woord met acht willekeurige tekens) en worden na 24 uur vanzelf geblokkeerd en overal uitgelogd. Op het demoscherm zie je tot wanneer ze werken, met een knop om ze weer 24 uur vrij te geven.</item>
+      <item>**Ingelogd blijven voor beheerders**: wie het beheer van Clubbeheer mag openen, blijft op een apparaat nu 30 dagen ingelogd in plaats van 180. Leden en instructeurs houden 180 dagen. Bestaande inlogcookies van beheerders worden automatisch ingekort.</item>
+      <item>Plugin System – Clubbeheer voor YOOtheme 1.3.7: blokkeert verlopen demo-accounts ook als niemand het demoscherm opent.</item>
     </addition>
   </changelog>
 </changelogs>
