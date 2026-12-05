@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.12.2",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.12.2.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.12.2",
+  "version": "0.13.0",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.13.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.13.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-05",
-  "changelog": "<h4>0.12.2</h4><ul><li>Opgelost: Bijsturen (en elke opdracht waarin de assistent iets onthoudt) stopte met \"Claude gaf fout 400: ... Invalid `signature` in `thinking` block ... The `system` prompt differs\". Het geheugen staat in de vaste instructies van de assistent; vulde remember het halverwege aan, dan veranderden die instructies tijdens de opdracht. Instructies en gereedschappen worden nu één keer per opdracht vastgelegd</li><li>De knop Opdracht geven (en Vraag in de Claude-app, ook in de editor) is nu opvallend oranje, zodat hij direct opvalt (wens eigenaar). Joomla en WordPress</li><li>Testen (afspraak eigenaar, na twee fouten die alleen de echte Claude zag): de nagebootste Claude (assistent/tests/lib/strict.php en mock_claude.py) controleert nu dezelfde regels als de echte API; nieuwe tests api_rules_test.php en system_stable_test.php; test met de echte Claude-API (live_api_test.php) en workflow Test Assistent. Release Assistent brengt niets uit als een test faalt</li></ul>"
+  "changelog": "<h4>0.13.0</h4><ul><li>Dashboard bovenaan het startscherm (wens eigenaar): tegels met iconen voor Opdracht geven, Wacht op goedkeuring (aantal, opent de opdracht), Meldingen van bezoekers (open meldingen), SEO-controle hele site (vult de opdracht in), Beveiliging (score, alleen voor beheerders) en Kosten deze maand. Kleur per tegel: oranje = hoofdactie, geel = er wacht iets, groen = niets te doen. Joomla en WordPress gelijk (Core\\Dashboard, dashboard.css); op de telefoon twee tegels naast elkaar</li><li>Opdrachten verwijderen (wens eigenaar: \"de lijst wordt erg lang\"): vinkjes en Aangevinkte verwijderen, met een bevestigingsvraag. Alleen opdrachten die klaar of mislukt zijn en geen voorstel hebben dat op goedkeuring wacht; de voorstellen zelf blijven bij Afgehandelde voorstellen staan (terugzetten blijft kunnen). Joomla: recht Verwijderen (core.delete), WordPress wsa_approve, met token/nonce</li><li>De lijst met opdrachten toont er 10 per pagina, met paginanummers</li><li>Knop Opnieuw proberen bij een mislukte opdracht (Joomla en WordPress): dezelfde opdracht, bijsturing en bijlagen nog een keer, zonder overtypen; de mislukte opdracht blijft als geschiedenis staan (wens eigenaar). Kern: Jobs::retry. Beveiliging: CSRF-token/nonce, recht opdracht geven (Joomla assistent.ask, WordPress wsa_ask), maandlimiet geldt ook hier, alleen mislukte opdrachten</li></ul>"
 }
