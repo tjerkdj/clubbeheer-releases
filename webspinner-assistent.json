@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.8.0",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.8.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.8.0",
+  "version": "0.8.1",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.8.1.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.8.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-05",
-  "changelog": "<h4>0.8.0</h4><ul><li>Stockfoto's: met een gratis Pixabay API-sleutel (Instellingen, onderdeel Stockfoto's; versleuteld opgeslagen) zoekt de assistent zelf gratis stockfoto's (search_stock_photos, met kleine voorbeelden zodat Claude kan kiezen) en zet de gekozen foto verkleind als WebP met een SEO-naam in de eigen mediamap (place_stock_photo). Werkt in opdrachten én vanuit de Claude-app; zonder sleutel staan beide gereedschappen uit</li><li>Waarom Pixabay: de API vraagt foto's op de eigen server te zetten (geen hotlinks naar een andere partij, beter voor AVG en snelheid). Unsplash eist via de API juist hotlinken; Pexels geeft op dit moment geen nieuwe sleutels uit</li><li>Werkwijze: stockfoto alleen als er geen eigen foto is of de eigenaar erom vraagt; nooit een alt-tekst of bijschrift alsof het de eigen vereniging of plek is; fotograaf en bron in het afsluitende bericht</li><li>Beveiliging: alleen https-adressen op pixabay.com (en subdomeinen) zonder doorverwijzingen, foto opnieuw opgezocht op id (geen URL van Claude), maximaal 15 MB, alleen JPEG/PNG/WebP, antwoorden 24 uur bewaard in een afgeschermde tijdelijke map (vraag van Pixabay), sleutel niet in cache of foutmeldingen. WordPress haalt op met wp_safe_remote_get</li><li>Help: nieuw stuk Stockfoto's (nl en en)</li></ul>"
+  "changelog": "<h4>0.8.1</h4><ul><li>Beveiliging: het koppelpunt voor de Claude-app geeft bij een fout geen interne melding meer naar buiten (wel in het foutlog van de site)</li><li>Beveiliging: hooguit 20 nieuwe koppelingen per uur, zodat niemand de site met aanmeldingen kan volschrijven</li><li>Beveiliging: de SEO- en linkcontrole volgt doorverwijzingen alleen binnen de eigen site, zodat een link de site nooit een verzoek naar een andere of interne server laat doen</li></ul>"
 }
