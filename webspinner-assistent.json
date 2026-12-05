@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.12.0",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.12.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.12.0",
+  "version": "0.12.1",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.12.1.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.12.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-05",
-  "changelog": "<h4>0.12.0</h4><ul><li>Instellingen via de chat en de Claude-app: nieuwe gereedschappen list_settings en propose_setting_change. Zeg bijvoorbeeld \"zet de meldknop aan\" en Claude maakt een voorstel dat je in het beheer goedkeurt, net als bij een pagina; Terugzetten zet de oude instellingen terug</li><li>Alleen een vaste lijst veilige instellingen: meldknop (aan/uit, e-mailadres, tekst, kleur, plek, privacylink, bewaartermijn), maandelijkse SEO-controle en e-mailadres, XML-sitemap (Joomla), huisstijl, toon en fotomap. Nooit API-sleutels, model, limieten, rechten, de koppeling of automatisch publiceren. Een instelling wordt nooit direct doorgevoerd, ook niet als \"direct doorvoeren\" aan staat; goedkeuren mag alleen wie de instellingen mag wijzigen (Joomla: Opties van de component, WordPress: manage_options). Elke waarde wordt gecontroleerd (e-mailadres, kleur, link, getal, map)</li><li>Gedeelde kern Core\\SiteSettings; Help: \"Instellingen via de chat\"</li><li>Meldingen via de chat en de Claude-app, ook zonder Claude-sleutel op de site: list_reports, read_report en propose_report_reply. Zeg \"pak de open meldingen op\": Claude leest ze (zonder e-mailadres of IP van de melder), doet voorstellen voor wat hij kan oplossen en stelt per melding een antwoord voor. Het antwoord gaat pas na goedkeuren per mail naar de melder; een verstuurd antwoord kan niet worden teruggezet</li><li>Meldingen samen laten oplossen: vink in de lijst meerdere meldingen aan (hooguit 20) en de assistent krijgt ze als één opdracht (met Claude-sleutel)</li><li>Mail bij meldingen instelbaar: meteen één mail per melding (zoals tot nu toe) of één overzicht per dag (Joomla via de systeemplugin, WordPress via WP-Cron). De melder krijgt altijd meteen een bevestiging</li></ul>"
+  "changelog": "<h4>0.12.1</h4><ul><li>Opgelost: een opdracht stopte met \"Claude gaf fout 400: … tool_use.input: Input should be an object\" zodra Claude een gereedschap zonder invoer gebruikte, zoals de SEO-controle van de hele site (seo_audit). Lege invoer gaat nu als object terug naar Claude. Test: php assistent/tests/empty_input_test.php</li><li>Meldknop: sluitknop (X) rechtsboven in het venster die altijd zichtbaar blijft; alleen het formulier eronder scrolt, en de hoogte volgt het zichtbare scherm (dvh). Aanleiding: melding op KC Friesland, op een iPad in liggende stand viel de knop Sluiten onderaan buiten beeld</li></ul>"
 }
