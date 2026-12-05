@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.9.0",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.9.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.9.0",
+  "version": "0.10.0",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.10.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.10.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-05",
-  "changelog": "<h4>0.9.0</h4><ul><li>YOOtheme: de assistent kan nu zelf blokken toevoegen (kop, tekst, foto, knop, kaart, lijst, scheidingslijn of een hele sectie), een bestaand blok kopiëren (zelfde opmaak, daarna eigen teksten) en een blok weghalen. Via layout_edits met op add, copy en remove, ook vanuit de Claude-app. De eigenaar hoeft de YOOtheme-builder niet meer te leren</li><li>Nieuw artikel in de opmaak van een bestaande YOOtheme-pagina: propose_new_article met layout_from (bijv. een nieuwsbericht met dezelfde kop en foto als de andere berichten)</li><li>Voorstel van een nieuw YOOtheme-artikel toont in het beheer de teksten in plaats van een leeg vak</li><li>Beveiliging: alleen bekende YOOtheme-elementen en eigenschappen (geen HTML-element, eigen CSS of code), opmaakwaarden alleen korte woorden, geen javascript:-links, HTML door het filter van Joomla, hooguit 80 onderdelen per toevoeging; toevoegen gaat nooit automatisch als kleine wijziging</li><li>Test: php assistent/tests/layout_test.php</li></ul>"
+  "changelog": "<h4>0.10.0</h4><ul><li>Beveiliging: nieuw scherm Beveiliging (Joomla: Componenten → Webspinner Assistent → Beveiliging, alleen Super Users; WordPress: Assistent → Beveiliging, alleen beheerders) met een stoplicht per punt en een percentage. De site gaat zelf na: updates van Joomla/WordPress en extensies, PHP-versie, HTTPS (en afdwingen), foutmeldingen en foutopsporing, gebruiker \"admin\", aantal hoofdbeheerders, tweestapsverificatie (Joomla; WordPress met de plugin Two Factor), Akeeba Admin Tools (geen, Core of Pro; bij Pro in Joomla ook firewall, geheim woord en .htaccess), de laatste geslaagde back-up (Akeeba Backup, in WordPress ook UpdraftPlus), het standaard tabelvoorvoegsel, een beschrijfbaar configuratiebestand, bestanden bewerken in het beheer (WordPress) en ongebruikte extensies</li><li>Wat de site niet kan zien, vraagt hij met Ja/Nee (back-ups buiten de server, terugzetten getest, Download ID van Akeeba, Quick Setup Wizard van Admin Tools, sterke wachtwoorden, en in WordPress tweestapsverificatie); antwoorden gelden een jaar. Bij elk rood of oranje punt staan uitleg, stappen per platform en een knop naar de juiste plek. Altijd uitgaand van Akeeba Admin Tools; de route leest alleen en verandert niets aan de site</li><li>Gedeelde kern Core\\Security (beoordeling, teksten nl/en en HTML), per platform alleen het verzamelen van de feiten; Help: nieuw hoofdstuk Beveiliging van de site</li></ul>"
 }
