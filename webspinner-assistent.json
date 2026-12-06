@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.16.6",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.16.6.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.16.6",
+  "version": "0.17.0",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.17.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.17.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-06",
-  "changelog": "<h4>0.16.6</h4><ul><li>Updates via de app: install_updates vond een net getoonde update niet meer (\"Geen (bekende) updates gekozen\"), omdat Joomla bij elke verse controle nieuwe nummers aan updates geeft. De id is nu vast per extensie (ext-<nummer>), zodat een id uit list_updates altijd blijft werken. Gevonden bij het bijwerken van KC Friesland naar 0.16.5 via de app</li><li>Teksten minder formeel (wens eigenaar 6 december 2026: \"minder formeel en geen u\"): \"Wat kan ik voor je doen?\" en overal je in plaats van u in de Nederlandse teksten van Joomla en WordPress; de assistent spreekt de eigenaar in zijn berichten aan met je</li><li>Tests: alle *_test.php en v016-e2e.js groen op Joomla 6.0.2</li></ul>"
+  "changelog": "<h4>0.17.0</h4><ul><li>WordPress-paginabouwers (wens eigenaar 6 december 2026: \"alle 3 die jij noemt\" en \"uiteraard yootheme\"): de assistent kan nu ook pagina's van **YOOtheme Pro, Elementor, Divi en WPBakery** wijzigen, niet alleen van de blokeditor en de klassieke editor</li><li>**YOOtheme Pro in WordPress**: zelfde mogelijkheden als in Joomla (layout_edits: teksten, foto's, knoppen en opmaak per onderdeel, verbergen, blokken en secties toevoegen/kopiëren/weghalen, kopniveau) en nieuwe pagina's in dezelfde opmaak (propose_new_post met layout_from). De YOOtheme-logica (Layout) zit nu in de gedeelde kern; Joomla gebruikt dezelfde code</li><li>**Elementor, Divi en WPBakery**: teksten, knopteksten, alt-teksten, kopniveau en foto's aanpassen binnen de bestaande opmaak (block_edits met pad per veld, ook find voor een stukje tekst). Opbouw, links en opmaak veranderen nooit; dynamische velden (Elementor) en onbekende onderdelen blijven ongemoeid. Elementor: wijzigingen in _elementor_data, opmaakcache van Elementor wordt vernieuwd, alt-teksten ook in de mediabibliotheek. Divi/WPBakery: veilige tekens in attributen (%22 resp. ``), geen shortcodes via de assistent ([ en ] als teken)</li><li>Voorbeeld, goedkeuren, aanpassen, terugzetten en SEO-controle werken ook voor deze bouwers; het overzicht van de wijzigingen noemt onderdelen in gewone woorden (\"Knop · knoptekst\", \"Sectie 1 › …\")</li><li>Andere bouwers (Beaver, Bricks, Oxygen, Avada, …): zoals eerst alleen titel, SEO en uitgelichte afbeelding</li><li>Tests: nieuw builders-e2e.js (met echte Elementor 4.4.2; Divi, WPBakery en YOOtheme met hun opslag), plus proposals-e2e, find-e2e, menu-e2e, v016-e2e op Joomla 6.0.2 en WordPress 7.1.5 en alle *_test.php groen. Nog niet gezien op een echte site met Divi, WPBakery of YOOtheme Pro voor WordPress</li></ul>"
 }
