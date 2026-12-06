@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.16.3",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.16.3.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.16.3",
+  "version": "0.16.4",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.16.4.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.16.4",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-06",
-  "changelog": "<h4>0.16.3</h4><ul><li>Melden aan Webspinner (melding eigenaar 6 december 2026: \"geen mail en de melding komt ook niet in de meldingen terecht\"): elke melding die je met de knop verstuurt, wordt nu ook op de site bewaard onder Meldingen → \"Verstuurd naar Webspinner\" (laatste 20, ingeklapt), met datum, soort, naam, tekst en of de mail is verstuurd. Lukt de mail niet, dan zegt de knop dat nu eerlijk (\"bewaard, maar de mail kon niet worden verstuurd\") in plaats van een algemene fout. Zo gaat er nooit meer een melding verloren. Joomla en WordPress gelijk</li><li>Tests: vendor_report_test.php (kopie en logboek), feedback-e2e.js en een browsertest van de knop op Joomla 6.0.2 en WordPress 7.1.5 groen</li></ul>"
+  "changelog": "<h4>0.16.4</h4><ul><li>Updates via de app (wens eigenaar 6 december 2026: \"dit is voor mij erg belangrijk dat jij zelf updates kan uitvoeren\"): list_updates en install_updates kijken nu altijd vers bij de updateservers. Joomla onthield het antwoord een uur (findUpdates met cache 3600), WordPress tot 12 uur; daardoor zag de app een net uitgebrachte versie niet. Geldt ook voor de dagelijkse automatische updates. Joomla en WordPress gelijk</li></ul>"
 }
