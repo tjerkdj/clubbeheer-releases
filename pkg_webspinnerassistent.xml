@@ -5,13 +5,13 @@
     <description>Webspinner Assistent: Claude schrijft en onderhoudt de site, met voorbeeld, goedkeuring en terugzetten.</description>
     <element>pkg_webspinnerassistent</element>
     <type>package</type>
-    <version>0.16.0</version>
+    <version>0.16.1</version>
     <client>site</client>
-    <infourl title="Webspinner Assistent 0.16.0">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.16.0</infourl>
+    <infourl title="Webspinner Assistent 0.16.1">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.16.1</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_webspinnerassistent-0.16.0.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_webspinnerassistent-0.16.1.zip</downloadurl>
     </downloads>
-    <sha512>bd90264bbc254b40e2aabd93f1d21d6239e87e7760543281d0297019ec4601785eb90c1e1edb207e52a2dd75c9af07c4e8af12f9bf1aa12c2606708eb74004ba</sha512>
+    <sha512>f8c0836e3418799f6477157dc9b3fd00bead0f1c32023ba4b1d8d78ade714c0ab620acc612bc60d128d70b3ae7bcbc5437067d6a11bc2afb60edb8cc12d8d656</sha512>
     <tags><tag>stable</tag></tags>
     <maintainer>Webspinner Internet Service</maintainer>
     <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>
