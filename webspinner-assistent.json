@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.19.0",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.19.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.19.0",
+  "version": "0.19.1",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.19.1.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.19.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-07",
-  "changelog": "<h4>0.19.0</h4><ul><li>**Automatische updates per extensie** (wens eigenaar 7 december 2026; plan Ictineo 6 december 2026): bij Opties → Onderhoud en updates → Per extensie kiezen zet je per extensie automatisch bijwerken aan of uit. Thema's, templates en paginabouwers (YOOtheme, Elementor, Divi, WPBakery e.a.) staan standaard uit; hun updates staan in mail en logboek als \"wacht op jou\" en kunnen met de hand of via de app. Instellingen auto_update_hold en auto_update_allow; een later geïnstalleerde extensie volgt de standaard (AutoUpdate::heldBy). Joomla toont alleen eigen extensies en geen onderdelen van een pakket (JoomlaUpdates::extensions geeft in_package).</li><li>**Controlelijst na de updates** (Core\\UpdateCheck, instelling auto_update_check, standaard aan): vóór de updates worden de homepage, twee pagina's uit het menu en de inlogpagina van het beheer opgehaald, daarna opnieuw. Nieuwe fout (status, PHP-/CMS-foutmelding), afgekapte of veel kortere pagina = mislukt: altijd een mail met de controlelijst en de automatische updates op pauze (auto_update_paused) tot de instellingen opnieuw worden opgeslagen. Uitslag onderaan het scherm Onderhoud en in list_updates via de app.</li><li>Test tests/updatecheck_test.php (30).</li></ul>"
+  "changelog": "<h4>0.19.1</h4><ul><li>Fout opgelost (gevonden op de testsite van de Ervaringsdeskundigenpool, 7 december 2026): via de koppeling met de Claude-app gaf een nieuw artikel bij direct doorvoeren \"Call to a member function getWebAssetManager() on null\". Het artikel werd wel opgeslagen, maar het voorstel stond op mislukt en het menu-item werd niet gemaakt. Oorzaak: het koppelpunt draait in onAfterInitialise, vóór Joomla een document laadt, terwijl een plugin bij het opslaan het document gebruikt. De systeemplugin geeft het koppelpunt nu eerst een leeg HTML-document. WordPress ongewijzigd (alleen versienummer).</li></ul>"
 }
