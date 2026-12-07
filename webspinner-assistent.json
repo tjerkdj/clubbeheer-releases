@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Assistent",
-  "version": "0.17.1",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.17.1.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.17.1",
+  "version": "0.18.0",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.18.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.18.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-06",
-  "changelog": "<h4>0.17.1</h4><ul><li>WordPress, YOOtheme Pro: goedkeuren, voorbeeld en terugzetten door iemand zonder het recht unfiltered_html (bijv. een redacteur op een multisite) maakten het YOOtheme-commentaar met de opbouw kapot (het HTML-filter van WordPress veranderde < en \" in tekens). Opslaan gaat nu via WpPlatform::savePost, dat voor een YOOtheme-pagina het filter alleen voor die opslag uitzet; de teksten erin zijn al gefilterd. Gevonden bij het maken van schermafdrukken voor de handleiding. Test in builders-e2e.js</li></ul>"
+  "date": "2026-12-07",
+  "changelog": "<h4>0.18.0</h4><ul><li>Knoppen **Opties** en **Help** rechtsboven op elk scherm (Joomla: in de werkbalk, Service\\OptionsMenu; WordPress: Admin::topBar, ook bij Meldingen). Opties opent de onderdelen van de instellingen en in Joomla ook de rechten. Instellingen en Help staan niet meer in het menu links (WordPress: alleen verborgen, de pagina's blijven bereikbaar); de dashboardtegel Help is weg, de tegel Instellingen verschijnt alleen zolang de assistent nog niet is ingesteld (wens eigenaar 7 december 2026).</li><li>Instellingen in zes onderdelen (Core\\SettingsNav): Abonnement, AI-dienst en kosten, Onderhoud en updates, Publiceren en huisstijl, Koppeling met de app, White label. Links een rij onderdelen, rechts kaarten, onderaan een vaste balk Opslaan die alles tegelijk bewaart; na Opslaan opent hetzelfde onderdeel weer. Eén bron voor beide platforms: media/css/settings.css en js/settings.js. Oude links (#wsa-maint, #wsa-claude-app enz.) openen het juiste onderdeel. Functies van het abonnement en onderhoudscontroles netjes als kaartjes (naam en uitleg stonden in Joomla door elkaar).</li><li>Opslaan staat vooraan in het formulier (Enter = Opslaan); Intrekken van een koppeling is een knop in hetzelfde formulier (Joomla formaction, WordPress wsa_revoke_grant).</li><li>Fout opgelost: Opslaan in Joomla's eigen scherm Opties (com_config, knop Opties rechtsboven in 0.17.x) wiste alle instellingen van de assistent (sleutels, licentie, onderhoud), omdat Joomla de componentparameters vervangt door alleen de velden uit config.xml. De systeemplugin (onExtensionBeforeSave) houdt de bestaande waarden nu vast.</li><li>Helpteksten en handleiding: verwijzingen naar Opties.</li></ul>"
 }
