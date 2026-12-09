@@ -3,9 +3,10 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.20</version>
+    <version>1.1.21</version>
     <addition>
-      <item>**Nieuwe naam: Clubspin.** Clubbeheer heet voortaan Clubspin, onderdeel van de Clubspin-familie (met Clubspin Social en Clubspin Feed). Je ziet de nieuwe naam in het menu, het beheer, de plugins, de e-mails en het werkwijze-document. Technisch verandert er niets: instellingen, gegevens, webadressen en updates blijven gewoon werken.</item>
+      <item>**Supportknop Melden aan Clubspin** in het beheer: rechtsonder in de schermen van Clubspin staat een oranje knop. Werkt er iets niet, zie je een fout of heb je een wens of tip, dan gaat je melding rechtstreeks per mail naar support@clubspin.nl, met het webadres van de site en de versies erbij. Alleen voor wie Clubspin mag beheren; antwoord komt op je eigen e-mailadres. Nederlands, Engels en Fries.</item>
+      <item>Plugin System – Clubspin voor YOOtheme 1.3.9 (draagt de knop).</item>
     </addition>
   </changelog>
 </changelogs>
