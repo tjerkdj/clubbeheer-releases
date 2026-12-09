@@ -3,9 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.19</version>
+    <version>1.1.20</version>
     <addition>
-      <item>Inlogpagina: de titel van het inlogkaartje (aanmelden en code invoeren) is iets kleiner. Aanleiding: tip via de meldknop op KC Friesland.</item>
+      <item>**Nieuwe naam: Clubspin.** Clubbeheer heet voortaan Clubspin, onderdeel van de Clubspin-familie (met Clubspin Social en Clubspin Feed). Je ziet de nieuwe naam in het menu, het beheer, de plugins, de e-mails en het werkwijze-document. Technisch verandert er niets: instellingen, gegevens, webadressen en updates blijven gewoon werken.</item>
     </addition>
   </changelog>
 </changelogs>
