@@ -1,11 +1,11 @@
 {
-  "name": "Webspinner Assistent",
-  "version": "0.20.3",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.20.3.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.20.3",
+  "name": "Webspinner Toolbox",
+  "version": "0.21.0",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.21.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.21.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-07",
-  "changelog": "<h4>0.20.3</h4><ul><li>**Knoppen Foto's en Documenten weer direct zichtbaar** (melding eigenaar 7 december 2026 op Studio Fitaal: \"mis ineens de knop foto's uploaden en de knop voor documenten\"). Stap 2 Foto's en bijlagen op het tabblad Nieuwe opdracht stond ingeklapt, waardoor alleen een regel zichtbaar was en de twee uploadvakken leken te ontbreken. Het blok staat nu standaard open, zowel in het vak Vraag in de Claude-app als bij een gewone opdracht. Joomla en WordPress gelijk.</li></ul>"
+  "date": "2026-12-09",
+  "changelog": "<h4>0.21.0</h4><ul><li>**Nieuwe naam: Webspinner Toolbox** (besluit eigenaar 9 december 2026; was Webspinner Assistent). Je ziet de nieuwe naam in het menu, op het dashboard, in de help, de mails, de koppeling met de Claude-app en in WordPress. De AI-assistent zelf heet binnen de Toolbox gewoon \"de assistent\". Bestaande dashboardmodule en geplande taak krijgen bij de update de nieuwe titel, tenzij je die zelf had veranderd. Technisch verandert er niets: instellingen, sleutels, licenties, koppelingen en updates blijven werken. Joomla en WordPress gelijk.</li></ul>"
 }
