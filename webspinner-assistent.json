@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.21.0",
-  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.21.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.21.0",
+  "version": "0.21.1",
+  "package": "https://webspinnerdesign.nl/componenten/webspinner-assistent-0.21.1.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.21.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-09",
-  "changelog": "<h4>0.21.0</h4><ul><li>**Nieuwe naam: Webspinner Toolbox** (besluit eigenaar 9 december 2026; was Webspinner Assistent). Je ziet de nieuwe naam in het menu, op het dashboard, in de help, de mails, de koppeling met de Claude-app en in WordPress. De AI-assistent zelf heet binnen de Toolbox gewoon \"de assistent\". Bestaande dashboardmodule en geplande taak krijgen bij de update de nieuwe titel, tenzij je die zelf had veranderd. Technisch verandert er niets: instellingen, sleutels, licenties, koppelingen en updates blijven werken. Joomla en WordPress gelijk.</li></ul>"
+  "changelog": "<h4>0.21.1</h4><ul><li>**Beveiliging: back-ups door de server tellen mee** (gevonden op Studio Fitaal, 9 december 2026). De route Beveiliging gaf rood voor \"geen back-up\" als Akeeba Backup ontbrak, terwijl het onderhoudsrapport wel de regel \"De server maakt … een back-up\" toont (instelling *Regel over de back-up in het rapport*, maint_backup_note). Staat die regel ingevuld en is er geen back-upprogramma, dan is het punt Back-ups nu groen met die regel als uitleg. Is Akeeba (of een WordPress-back-upplugin) er wel, dan telt zoals altijd de datum van de laatste back-up. Joomla en WordPress gelijk; 4 extra controles in tests/security_test.php.</li></ul>"
 }
