@@ -5,13 +5,13 @@
     <description>Clubspin Social: eenvoudig sociaal netwerk voor Joomla met profielen, tijdlijn en inloggen met e-mailcode.</description>
     <element>pkg_clubsocial</element>
     <type>package</type>
-    <version>0.12.9</version>
+    <version>0.12.10</version>
     <client>site</client>
-    <infourl title="Clubspin Social 0.12.9">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/clubsocial-v0.12.9</infourl>
+    <infourl title="Clubspin Social 0.12.10">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/clubsocial-v0.12.10</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubsocial-0.12.9.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_clubsocial-0.12.10.zip</downloadurl>
     </downloads>
-    <sha512>d0aa899f27642391fc99af201e016f17ca026d1ff856542fc68f16f9fd538be6358cf905139ee4715c9bfaf36bb618aa0707717078d0cb7691c2594c9cec5940</sha512>
+    <sha512>7e9faa656c47768cb18d4867eb5f26418b18d8a9025ebb2aaab95ac0917d1d0f5b55873761f802040188cfc00c0ed13ba3b7ffba3bf36def32d9dac01b5baa74</sha512>
     <tags><tag>stable</tag></tags>
     <maintainer>Webspinner Internet Service</maintainer>
     <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>
