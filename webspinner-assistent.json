@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.34.0",
-  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.34.0/webspinner-toolbox-wordpress-0.34.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.34.0",
+  "version": "0.35.0",
+  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.35.0/webspinner-toolbox-wordpress-0.35.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.35.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-14",
-  "changelog": "<h4>0.34.0</h4><ul><li>FormSpin zit in het Toolbox-pakket (Joomla): met formulieren in het abonnement wordt het vanzelf geïnstalleerd, en het wordt met de Toolbox bijgewerkt.</li></ul>"
+  "changelog": "<h4>0.35.0</h4><ul><li>**Nieuwsbriefgroepen** (wens eigenaar 13 december 2026): bij elke nieuwsbrief kies je *Aan wie*: **Leden** (automatisch uit Clubspin Bedrijvengids, Clubspin of Clubspin Social op dezelfde site; bij Clubspin alleen wie de nieuwsbrief aanvinkte), **Niet-leden** en **eigen groepen**.</li><li>**Testgroep** (scherm Nieuwsbrief → Groepen): de testmail gaat naar die adressen; leeg = naar jou.</li><li>Wie zich uitschreef blijft weg, ook als lid; een lid verwijderen telt als uitschrijven. Wie geen lid meer is, gaat van de lijst.</li><li>WordPress: eigen groepen en testgroep (geen automatische leden).</li><li>**Koppelplugins:** elk component kan zijn leden aanmelden bij de nieuwsbrief (Joomla: plugingroep *wsnieuwsbrief*; WordPress: filter `wsa_newsletter_sources`), zie `docs/nieuwsbrief-koppelen.md`. De Clubspin-onderdelen zijn de eerste plugin.</li></ul>"
 }
