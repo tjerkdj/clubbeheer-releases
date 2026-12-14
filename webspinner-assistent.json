@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.41.1",
-  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.41.1/webspinner-toolbox-wordpress-0.41.1.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.41.1",
+  "version": "0.41.2",
+  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.41.2/webspinner-toolbox-wordpress-0.41.2.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.41.2",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-14",
-  "changelog": "<h4>0.41.1</h4><ul><li>llms.txt werkt nu ook als de server losse .txt-bestanden weigert (bijv. Admin Tools: \"403 geen toegang\"). De Toolbox merkt dat zelf, haalt het bestand weg en biedt llms.txt zelf aan. Niemand hoeft iets in te stellen. Joomla en WordPress.</li></ul>"
+  "changelog": "<h4>0.41.2</h4><ul><li>Controles volgen nu de doorverwijzing tussen www en zonder www op de eigen site. Daardoor herstelt llms.txt zichzelf ook als je via de Claude-app werkt, en is de homepage dan weer te lezen.</li></ul>"
 }
