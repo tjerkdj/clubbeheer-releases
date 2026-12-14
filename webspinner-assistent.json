@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.40.0",
-  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.40.0/webspinner-toolbox-wordpress-0.40.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.40.0",
+  "version": "0.41.0",
+  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.41.0/webspinner-toolbox-wordpress-0.41.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.41.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-14",
-  "changelog": "<h4>0.40.0</h4><ul><li>Installatiehulp door de AI: typ in de Claude-app \"Doe de installatiehulp\". De assistent loopt de open stappen af (huisstijl en toon, sitemap, bedrijfsgegevens, meldknop, onderhoud, privacy, beveiliging, formulier, testopdracht), draait de controles, stelt wijzigingen voor en vinkt af wat klaar is. Sleutels, licentie, rechten en accounts blijven bij de eigenaar.</li><li>Installatiehulp overzichtelijker: eerst wat jij doet, dan wat de AI doet; de koppeling met de app is nu stap 2; klare stappen zijn ingeklapt.</li><li>Scherm SEO opnieuw ingedeeld: bovenaan \"Nu doen\", daaronder tegels per onderdeel; elk onderdeel opent in een eigen scherm met een knop terug.</li><li>Formulieren (FormSpin) staat als tegel op het dashboard en in het menu (Joomla).</li><li>Pop-ups en meldingen: het formulier voor een nieuwe melding zit achter de knop Nieuwe melding.</li><li>De assistent kan de Bedrijfsgegevens voor Google invullen via een voorstel.</li></ul>"
+  "changelog": "<h4>0.41.0</h4><ul><li>Links zonder naam: de assistent kan de social iconen in de YOOtheme-instellingen (kop, mobiel menu) een naam geven (`list_theme_links`, `propose_theme_labels`), terug te zetten. Joomla en WordPress.</li><li>YOOtheme-buildermodules (bijv. de footer) zijn nu te lezen en te wijzigen; die stonden op echte sites als \"niet wijzigbaar\".</li></ul>"
 }
