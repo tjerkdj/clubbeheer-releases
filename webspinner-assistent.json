@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.39.0",
-  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.39.0/webspinner-toolbox-wordpress-0.39.0.zip",
-  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.39.0",
+  "version": "0.40.0",
+  "package": "https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.40.0/webspinner-toolbox-wordpress-0.40.0.zip",
+  "url": "https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.40.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-14",
-  "changelog": "<h4>0.39.0</h4><ul><li>Logboek: wat de Toolbox doorvoert, terugzet, bijwerkt of installeert staat nu ook in Joomla bij Gebruikers → Acties van gebruikers (niet in WordPress).</li><li>Doorverwijzingen: tot 50 oude adressen in één voorstel doorsturen naar nieuwe (Joomla via Systeem - Redirect, WordPress via de Toolbox); in één keer terug te zetten. Werkt alleen voor adressen die niet meer bestaan.</li><li>Vaste blokken: de assistent kan Joomla-modules (eigen HTML en YOOtheme-builder) en WordPress-widgets (tekst, HTML, blok) lezen en de titel of inhoud wijzigen, bijvoorbeeld de tekst in de footer.</li><li>Waarschuwing per mail aan de hoofdbeheerders als een bevestiging wordt uitgezet (koppeling meteen doorvoeren, volledig beheer via de app, kleine wijzigingen automatisch).</li><li>Website-wizard: leest nu tot 100 pagina's van een oude site (was 25) en bouwt grote sites in delen van 15 oude pagina's, zodat er geen tekst meer van de opdracht wordt afgekapt.</li></ul>"
+  "changelog": "<h4>0.40.0</h4><ul><li>Installatiehulp door de AI: typ in de Claude-app \"Doe de installatiehulp\". De assistent loopt de open stappen af (huisstijl en toon, sitemap, bedrijfsgegevens, meldknop, onderhoud, privacy, beveiliging, formulier, testopdracht), draait de controles, stelt wijzigingen voor en vinkt af wat klaar is. Sleutels, licentie, rechten en accounts blijven bij de eigenaar.</li><li>Installatiehulp overzichtelijker: eerst wat jij doet, dan wat de AI doet; de koppeling met de app is nu stap 2; klare stappen zijn ingeklapt.</li><li>Scherm SEO opnieuw ingedeeld: bovenaan \"Nu doen\", daaronder tegels per onderdeel; elk onderdeel opent in een eigen scherm met een knop terug.</li><li>Formulieren (FormSpin) staat als tegel op het dashboard en in het menu (Joomla).</li><li>Pop-ups en meldingen: het formulier voor een nieuwe melding zit achter de knop Nieuwe melding.</li><li>De assistent kan de Bedrijfsgegevens voor Google invullen via een voorstel.</li></ul>"
 }
