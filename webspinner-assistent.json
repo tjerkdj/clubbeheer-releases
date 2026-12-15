@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.53.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.53.0/webspinner-toolbox-wordpress-0.53.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.53.0",
+  "version": "0.54.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.54.0/webspinner-toolbox-wordpress-0.54.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.54.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-15",
-  "changelog": "<h4>0.53.0</h4><ul><li>**Sterren bij de meldknop** (wens eigenaar): in het meldformulier op de website kan de bezoeker optioneel 1 tot 5 sterren geven bij *Hoe was je ervaring met deze website?*. Is de melding afgehandeld (Aangepast of Niet aangepast), dan vraagt de mail aan de melder om sterren en staat op de statuspagina *Hoe was je ervaring met de afhandeling?* met sterren en een toelichting (werkt ook zonder JavaScript). Het beheer krijgt een mail en ziet de sterren bij de melding; de assistent ziet ze ook. Niet in de meldknop naar Webspinner. Nieuwe kolommen `rating`, `rating_done`, `rating_note` (0.53.0.sql, WordPress via dbDelta). Teksten nl/en/fy (Fries nog laten nakijken).</li></ul>"
+  "changelog": "<h4>0.54.0</h4><ul><li>**Toolbox in de WebSpinner-huisstijl** (wens eigenaar, naar het scherm in de demofilm): nieuw `media/css/huisstijl.css`, op elk beheerscherm geladen via de Dispatcher (Joomla) en in WordPress na admin.css. Lichte grond #FFF8F0, oranje hoofdknoppen #E8731A met donkere tekst #1F2A33 (contrast 4,8), blauwe groepskoppen, zachte kaarten. Statuskleuren blijven: groen = in orde, geel = let op, rood = fout; neutraal is nu blauw, accent oranje. Alleen uiterlijk, geen functies.</li><li>**Donkere modus van Joomla:** het werkvlak van de Toolbox blijft licht (de schermen waren daar deels onleesbaar: labels, koppen en teksten wit op wit of donker op donker). Menu en kop van Joomla volgen de modus.</li><li>Klantdashboard op de klantsite blijft in de templatekleur van de klant.</li><li>Test: `tests/huisstijl_test.php` (kleuren, contrast, rood blijft rood, overal geladen, WordPress-zip).</li></ul>"
 }
