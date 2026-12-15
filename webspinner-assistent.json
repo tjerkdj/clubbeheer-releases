@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.44.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.44.1/webspinner-toolbox-wordpress-0.44.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.44.1",
+  "version": "0.45.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.45.0/webspinner-toolbox-wordpress-0.45.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.45.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-15",
-  "changelog": "<h4>0.44.1</h4><ul><li>Dashboard: Formulieren staat bij de groep Assistent (wens eigenaar).</li></ul>"
+  "changelog": "<h4>0.45.0</h4><ul><li>Huisstijl via de koppeling (wens eigenaar): logo's (licht, op donker, mobiel), favicon/touchicon, cookiemelding en footer van YOOtheme Pro lezen (`read_theme_brand`) en wijzigen in één voorstel met back-up (`propose_theme_brand`, `Core\\ThemeBrand`). Joomla en WordPress.</li><li>Nieuw gereedschap `place_brand_file`: logo of favicon uit het gesprek direct in de map huisstijl zetten (SVG veilig gemaakt, PNG/WebP/ICO gecontroleerd op inhoud, bestaande bestanden blijven staan). Alleen voor wie voorstellen mag doorvoeren.</li></ul>"
 }
