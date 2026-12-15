@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.46.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.46.0/webspinner-toolbox-wordpress-0.46.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.46.0",
+  "version": "0.47.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.47.0/webspinner-toolbox-wordpress-0.47.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.47.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-15",
-  "changelog": "<h4>0.46.0</h4><ul><li>Doorlopend jaartal (wens eigenaar: op alle sites): `{jaartal}` (of `{year}`) op de website wordt het huidige jaar, bijvoorbeeld in de footer \"© {jaartal} Bedrijfsnaam\" (`Core\\Year`; Joomla in onAfterRender, WordPress met een uitvoerbuffer vanaf template_redirect). Alleen in de tekst: niet in script, style, textarea, commentaar of attributen, zodat bewerkschermen de code houden. Test: `tests/year_test.php`.</li></ul>"
+  "changelog": "<h4>0.47.0</h4><ul><li>Pop-ups en meldingen mooier, voor alle sites (wens eigenaar): nieuwe kleur **Huisstijlkleur van de site** (standaard voor nieuwe meldingen) die de kleur en het verloop van de primaire knop van het thema overneemt (YOOtheme), anders theme-color of de WordPress-hoofdkleur, met automatisch leesbare tekstkleur. Pop-up met gekleurde kop, knop \"Begrepen\"/\"Sluiten\", zachte schaduw, wazige achtergrond en invliegen; op de telefoon een paneel dat van onderen opschuift. Respecteert minder beweging. Bestaande meldingen houden hun kleur.</li></ul>"
 }
