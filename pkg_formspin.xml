@@ -5,13 +5,13 @@
     <description>Formulieren voor Joomla die naadloos werken met YOOtheme Pro, spamvrij zonder reCAPTCHA.</description>
     <element>pkg_formspin</element>
     <type>package</type>
-    <version>0.5.0</version>
+    <version>0.6.0</version>
     <client>site</client>
-    <infourl title="FormSpin 0.5.0">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/formspin-v0.5.0</infourl>
+    <infourl title="FormSpin 0.6.0">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/formspin-v0.6.0</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_formspin-0.5.0.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://webspinnerdesign.nl/componenten/pkg_formspin-0.6.0.zip</downloadurl>
     </downloads>
-    <sha512>9e118c39bd2f98e8e49b01170b123251a383dbf6d0bfac35ef90b39f6384316344dd4fb03065ca618d1f8c1c62fefd7a711947935c9732f0ace96bb1fa88d9e5</sha512>
+    <sha512>11350565feafb9cf5b31f7193c4e597e3aae948f315cbc12d922819bdc27f205155c5c0f2a536bb92958b5c93e9490880584af4dadb960e68ca0e386723d03d5</sha512>
     <tags><tag>stable</tag></tags>
     <maintainer>WebSpinner internet service</maintainer>
     <maintainerurl>https://www.webspinnerdesign.nl</maintainerurl>
