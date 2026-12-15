@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.44.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.44.0/webspinner-toolbox-wordpress-0.44.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.44.0",
+  "version": "0.44.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.44.1/webspinner-toolbox-wordpress-0.44.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.44.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-15",
-  "changelog": "<h4>0.44.0</h4><ul><li>Dashboard ingedeeld in groepen met een kop en een lijn ertussen (wens eigenaar): Assistent, Website en inhoud, Vindbaarheid, Onderhoud en beveiliging.</li><li>Website-wizard alleen voor het eigen team (e-mailadres op @webspinnerdesign.nl of @ictineo.nl): tegel en menu-item verborgen, scherm en opslaan geweigerd voor anderen (besluit eigenaar).</li></ul>"
+  "changelog": "<h4>0.44.1</h4><ul><li>Dashboard: Formulieren staat bij de groep Assistent (wens eigenaar).</li></ul>"
 }
