@@ -7,9 +7,9 @@
     <type>package</type>
     <version>0.43.1</version>
     <client>site</client>
-    <infourl title="Webspinner Toolbox 0.43.1">https://github.com/tjerkdj/clubbeheer-releases/releases/tag/assistent-v0.43.1</infourl>
+    <infourl title="Webspinner Toolbox 0.43.1">https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.43.1</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://github.com/tjerkdj/clubbeheer-releases/releases/download/assistent-v0.43.1/webspinner-toolbox-joomla-0.43.1.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.43.1/webspinner-toolbox-joomla-0.43.1.zip</downloadurl>
     </downloads>
     <sha512>43b32fca0b8150c293f3ecf9e047f3b23e56fb8d186b982f69ffe1e63c079ed5d9919887ec3131c4a003b5098dd82953cc8567dc27c24e3b62ff7c494295950e</sha512>
     <tags><tag>stable</tag></tags>
