@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.47.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.47.0/webspinner-toolbox-wordpress-0.47.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.47.0",
+  "version": "0.48.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.48.0/webspinner-toolbox-wordpress-0.48.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.48.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-15",
-  "changelog": "<h4>0.47.0</h4><ul><li>Pop-ups en meldingen mooier, voor alle sites (wens eigenaar): nieuwe kleur **Huisstijlkleur van de site** (standaard voor nieuwe meldingen) die de kleur en het verloop van de primaire knop van het thema overneemt (YOOtheme), anders theme-color of de WordPress-hoofdkleur, met automatisch leesbare tekstkleur. Pop-up met gekleurde kop, knop \"Begrepen\"/\"Sluiten\", zachte schaduw, wazige achtergrond en invliegen; op de telefoon een paneel dat van onderen opschuift. Respecteert minder beweging. Bestaande meldingen houden hun kleur.</li></ul>"
+  "changelog": "<h4>0.48.0</h4><ul><li>Pop-ups en meldingen (wens eigenaar): **formaat** (klein, gemiddeld, groot) en een **eigen afbeelding**, te uploaden in het formulier (JPG, PNG, WebP of GIF tot 5 MB; gecontroleerd met getimagesize, willekeurige naam in `images/wsa-meldingen` of de WordPress-uploadmap). De afbeelding als foto boven de tekst of als achtergrond achter de tekst (met donker verloop voor leesbaarheid). Ook een balk kan een achtergrondafbeelding krijgen. Nieuwe kolommen `size`, `image`, `image_mode` (0.48.0.sql, WordPress via dbDelta).</li></ul>"
 }
