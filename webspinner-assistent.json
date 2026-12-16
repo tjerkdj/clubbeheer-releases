@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.57.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.57.0/webspinner-toolbox-wordpress-0.57.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.57.0",
+  "version": "0.57.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.57.1/webspinner-toolbox-wordpress-0.57.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.57.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-16",
-  "changelog": "<h4>0.57.0</h4><ul><li>**Toestemmingsbanner en scripts via de koppeling** (wens eigenaar): `read_theme_scripts` / `propose_theme_scripts` (`Core\\ThemeScripts`), Joomla en WordPress, met back-up. Banner: `consent.type` (none, opt-in, opt-out), opmaak, teksten en knoppen. Scripts (lijst `scripts` in de YOOtheme-instellingen, opbouw uit YOOtheme 5.0.58 `packages/theme-consent`): toevoegen, wijzigen, uitzetten (`status` disabled) en weghalen; eigen code (head/body, mét `<script>`-tag) of kant-en-klaar (bijv. `script-google-analytics` met `api_key`), met `category` (functional, preferences, statistics, marketing) en `service`. Code toevoegen of wijzigen alleen met `owner_approved` na akkoord eigenaar; geen PHP, iframe/object/form alleen in `<noscript>` (Google Tag Manager). `scripts` gaat niet meer via `propose_theme_settings`.</li><li>Test: `tests/theme_all_test.php` (66 checks).</li></ul>"
+  "changelog": "<h4>0.57.1</h4><ul><li>**Knop Oplossen bij Tweestapsverificatie gaf een foutmelding** (Beveiliging, Joomla; gemeld op stichtingkerkwons.nl): de link naar de verificatiemethoden miste de gebruiker. Hij opent nu de tweestapsverificatie van de ingelogde beheerder.</li></ul>"
 }
