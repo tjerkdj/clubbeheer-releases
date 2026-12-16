@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.54.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.54.1/webspinner-toolbox-wordpress-0.54.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.54.1",
+  "version": "0.55.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.55.0/webspinner-toolbox-wordpress-0.55.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.55.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-16",
-  "changelog": "<h4>0.54.1</h4><ul><li>**Instellingen werden niet bewaard op sites met de Joomla-cache aan** (gemeld op stichtingkerkwons.nl): na Opslaan stond er \"Instellingen opgeslagen\", maar de pagina toonde de oude instellingen en de Toolbox werkte er ook mee. Joomla bewaart de extensies met hun parameters in de cachegroep `_system`; de Toolbox schrijft zijn instellingen rechtstreeks in de database en leegde die groep niet. Nu wordt `_system` na elk opslaan geleegd (beheer en website), zoals Joomla zelf doet. Alleen Joomla; WordPress had dit niet.</li></ul>"
+  "changelog": "<h4>0.55.0</h4><ul><li>**Lettertype via de koppeling** (wens eigenaar, gevonden bij de nieuwe WebSpinner-site): gereedschap `propose_theme_font` (`Core\\ThemeFont`, Joomla en WordPress). Haalt een Google Font op (alleen latin en latin-ext, alleen woff2 van fonts.gstatic.com), zet de bestanden in het child theme (`css/fonts/`) en zet een `@font-face`-blok met tekst- en koplettertype bovenaan `css/custom.css`, met back-up. Lokaal (niets naar Google bij bezoekers), meteen zichtbaar zonder hercompileren van YOOtheme; opnieuw aanroepen vervangt het vorige blok. `ThemeCss::check` staat nu ook `url(fonts/<naam>.woff2)` toe. Test `tests/themefont_test.php`.</li></ul>"
 }
