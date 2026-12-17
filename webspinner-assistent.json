@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.57.2",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.57.2/webspinner-toolbox-wordpress-0.57.2.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.57.2",
+  "version": "0.58.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.58.0/webspinner-toolbox-wordpress-0.58.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.58.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-17",
-  "changelog": "<h4>0.57.2</h4><ul><li>Klantdashboard: de knoppen boven een geopend onderdeel staan nu als rustige tabbalk in één kader (melding eigenaar). Alle knoppen dezelfde vorm, geen gekleurde bovenrand meer, het actieve onderdeel gevuld in de kleur van de kop; op de telefoon één regel die je opzij schuift. Kop boven een onderdeel compacter. Alle blokken (inhoud van een onderdeel, kaarten bij Stand van zaken, Meer mogelijk, tegoed) nu op wit, dat leest beter op een grijze of gekleurde site (wens eigenaar).</li><li>Beweging: tegels, kaarten en de knop Nieuwe opdracht komen iets omhoog als je er met de muis overheen gaat en veren in bij klikken (uit bij 'minder beweging' in het systeem).</li><li>Logischere volgorde: Je website aanpassen, Contact met bezoekers (Formulieren, Meldingen, Nieuwsbrief, Pop-ups), Gevonden worden, Onderhoud en veiligheid.</li></ul>"
+  "changelog": "<h4>0.58.0</h4><ul><li>**Nieuwsbrief met eigen ontwerp** (wens eigenaar, ontwerp Peter Fransz voor De Hemrik): in de nieuwsbriefinstellingen *Eigen ontwerp* met kop- en voetafbeelding (jpg/png, https of pad op de site), kleur en tekst van de knop en een lettertype (Montserrat, Open Sans, Lato, Roboto). Met een kopafbeelding: kop en voet als afbeelding, kopjes in de huisstijlkleur, foto's over de volle breedte, rode knop rechts (werkt ook in Outlook), stippellijn tussen de berichten. Adres en uitschrijven blijven als tekst onderaan. Zonder kopafbeelding blijft de oude opmaak.</li><li>**Klantdashboard: eigen onderdelen van de site** (melding eigenaar \"ik mis de bedrijvengids\"): staat er een menu-item *Beheer op de website* van Clubspin Bedrijvengids, Clubspin of Clubspin Social en mag de klant dat onderdeel beheren, dan komt er een tegel bij *Je website aanpassen*. WordPress: filter `wsa_client_links`.</li></ul>"
 }
