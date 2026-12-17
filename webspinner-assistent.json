@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.57.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.57.1/webspinner-toolbox-wordpress-0.57.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.57.1",
+  "version": "0.57.2",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.57.2/webspinner-toolbox-wordpress-0.57.2.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.57.2",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
-  "date": "2026-12-16",
-  "changelog": "<h4>0.57.1</h4><ul><li>**Knop Oplossen bij Tweestapsverificatie gaf een foutmelding** (Beveiliging, Joomla; gemeld op stichtingkerkwons.nl): de link naar de verificatiemethoden miste de gebruiker. Hij opent nu de tweestapsverificatie van de ingelogde beheerder.</li></ul>"
+  "date": "2026-12-17",
+  "changelog": "<h4>0.57.2</h4><ul><li>Klantdashboard: de knoppen boven een geopend onderdeel staan nu als rustige tabbalk in één kader (melding eigenaar). Alle knoppen dezelfde vorm, geen gekleurde bovenrand meer, het actieve onderdeel gevuld in de kleur van de kop; op de telefoon één regel die je opzij schuift. Kop boven een onderdeel compacter. Alle blokken (inhoud van een onderdeel, kaarten bij Stand van zaken, Meer mogelijk, tegoed) nu op wit, dat leest beter op een grijze of gekleurde site (wens eigenaar).</li><li>Beweging: tegels, kaarten en de knop Nieuwe opdracht komen iets omhoog als je er met de muis overheen gaat en veren in bij klikken (uit bij 'minder beweging' in het systeem).</li><li>Logischere volgorde: Je website aanpassen, Contact met bezoekers (Formulieren, Meldingen, Nieuwsbrief, Pop-ups), Gevonden worden, Onderhoud en veiligheid.</li></ul>"
 }
