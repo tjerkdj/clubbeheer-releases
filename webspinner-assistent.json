@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.58.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.58.0/webspinner-toolbox-wordpress-0.58.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.58.0",
+  "version": "0.58.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.58.1/webspinner-toolbox-wordpress-0.58.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.58.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-17",
-  "changelog": "<h4>0.58.0</h4><ul><li>**Nieuwsbrief met eigen ontwerp** (wens eigenaar, ontwerp Peter Fransz voor De Hemrik): in de nieuwsbriefinstellingen *Eigen ontwerp* met kop- en voetafbeelding (jpg/png, https of pad op de site), kleur en tekst van de knop en een lettertype (Montserrat, Open Sans, Lato, Roboto). Met een kopafbeelding: kop en voet als afbeelding, kopjes in de huisstijlkleur, foto's over de volle breedte, rode knop rechts (werkt ook in Outlook), stippellijn tussen de berichten. Adres en uitschrijven blijven als tekst onderaan. Zonder kopafbeelding blijft de oude opmaak.</li><li>**Klantdashboard: eigen onderdelen van de site** (melding eigenaar \"ik mis de bedrijvengids\"): staat er een menu-item *Beheer op de website* van Clubspin Bedrijvengids, Clubspin of Clubspin Social en mag de klant dat onderdeel beheren, dan komt er een tegel bij *Je website aanpassen*. WordPress: filter `wsa_client_links`.</li></ul>"
+  "changelog": "<h4>0.58.1</h4><ul><li>**Nieuwsbrief: webp als kop of voet** (De Hemrik, voet van Peter Fransz): kies je bij *Eigen ontwerp* een webp (of avif) op de site, dan maakt de Toolbox er automatisch een jpg naast en gebruikt die, want Outlook toont geen webp. Eerst werd een webp bij het opslaan stilletjes leeggemaakt, waardoor de nieuwsbrief zonder voet zat. Een afbeelding die echt niet kan, geeft nu een duidelijke melding en er verandert niets.</li></ul>"
 }
