@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.58.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.58.1/webspinner-toolbox-wordpress-0.58.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.58.1",
+  "version": "0.59.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.59.0/webspinner-toolbox-wordpress-0.59.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.59.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-17",
-  "changelog": "<h4>0.58.1</h4><ul><li>**Nieuwsbrief: webp als kop of voet** (De Hemrik, voet van Peter Fransz): kies je bij *Eigen ontwerp* een webp (of avif) op de site, dan maakt de Toolbox er automatisch een jpg naast en gebruikt die, want Outlook toont geen webp. Eerst werd een webp bij het opslaan stilletjes leeggemaakt, waardoor de nieuwsbrief zonder voet zat. Een afbeelding die echt niet kan, geeft nu een duidelijke melding en er verandert niets.</li></ul>"
+  "changelog": "<h4>0.59.0</h4><ul><li>**Menu-items wijzigen via de koppeling** (Joomla, wens eigenaar): nieuw gereedschap `propose_menu_item_change` voor een bestaand menu-item: titel, toegang (Openbaar, Geregistreerd, Gast, Speciaal of een eigen niveau), aan/uit en verplaatsen naar een ander menu. Met back-up en terug te zetten, net als modules (`Service/MenuItemEdit.php`, via Joomla's eigen menutabel). De startpagina kun je niet uitzetten of verplaatsen; een item met subitems verplaats je in het beheer. `list_menu_items` toont nu ook de toegang. Rechten: Bewerken (en voor aan/uit: Status wijzigen) bij Menu's. WordPress kent geen toegang per menu-item: daar verandert niets.</li><li>**Plaats in het menu in gewone taal** (Joomla en WordPress, melding eigenaar: voor een leek vreemd): bij een nieuw artikel/nieuwe pagina staat eerst *Zichtbaar in het menu, als eigen knop* / *onder “…”*, dan *Niet in het menu, wel een eigen webadres*, als laatste *Nergens: alleen te vinden via een link*; menunamen alleen als er meer menu's zijn. Uitleg eronder zegt wat je kiest als je twijfelt.</li></ul>"
 }
