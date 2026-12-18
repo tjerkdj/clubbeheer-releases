@@ -3,10 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.25</version>
+    <version>1.1.26</version>
     <addition>
-      <item>**Inlogcode met één klik.** In de mail met de inlogcode zijn de code en een nieuwe knop *Code invullen en inloggen* aanklikbaar: de inlogpagina opent met de code al ingevuld en logt meteen in. Dat werkt in de browser waarin je de code hebt aangevraagd; op een ander apparaat zegt de pagina dat en kun je de code gewoon overtypen. De code gaat niet mee naar de server in het adres (staat achter #), dus komt niet in logbestanden.</item>
-      <item>De code in de mail heeft nu de huisstijlkleur van de club (instelling Kleur e-mail) in plaats van vast grijsblauw.</item>
+      <item>**Demo met komende startmomenten.** De demoknop maakt nu voor elke cursus zonder komend startmoment een nieuwe groep die over 2 tot 6 weken begint (nooit op een feestdag), met een paar inschrijvingen. Zo tonen de cursuspagina's en het cursusoverzicht op een demosite echte startdatums en vrije plaatsen in plaats van *Start bij voldoende aanmeldingen*. Verwijderen van de demo haalt deze groepen ook weer weg.</item>
     </addition>
   </changelog>
 </changelogs>
