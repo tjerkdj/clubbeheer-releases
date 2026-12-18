@@ -3,9 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.26</version>
+    <version>1.1.27</version>
     <addition>
-      <item>**Demo met komende startmomenten.** De demoknop maakt nu voor elke cursus zonder komend startmoment een nieuwe groep die over 2 tot 6 weken begint (nooit op een feestdag), met een paar inschrijvingen. Zo tonen de cursuspagina's en het cursusoverzicht op een demosite echte startdatums en vrije plaatsen in plaats van *Start bij voldoende aanmeldingen*. Verwijderen van de demo haalt deze groepen ook weer weg.</item>
+      <item>**Kop op de inschrijfpagina weer leesbaar.** De titel *Inschrijven voor ...* in het donkerblauwe vlak was donker op donker (YOOtheme gaf koppen zijn eigen kleur). Hij is nu wit, net als de andere koppen in dat vlak, ook op de telefoon.</item>
     </addition>
   </changelog>
 </changelogs>
