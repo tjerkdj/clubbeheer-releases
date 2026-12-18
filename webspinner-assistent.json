@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.61.10",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.61.10/webspinner-toolbox-wordpress-0.61.10.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.61.10",
+  "version": "0.61.11",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.61.11/webspinner-toolbox-wordpress-0.61.11.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.61.11",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-18",
-  "changelog": "<h4>0.61.10</h4><ul><li>Knop \"Terug naar het dashboard\" (met huisje) in alle schermen van de Toolbox, net als in FormSpin. Eerst stond er alleen \"Dashboard\", en in Verbinden, Installatiehulp, Wijziging, Opdracht en Melding ontbrak de knop.</li></ul>"
+  "changelog": "<h4>0.61.11</h4><ul><li>Schildje \"Bewaakt door WebSpinner Guard\" onderaan de website staat niet meer standaard aan (besluit eigenaar). Aanzetten kan per site in de Guard-instellingen.</li></ul>"
 }
