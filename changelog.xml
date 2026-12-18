@@ -3,9 +3,10 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.24</version>
+    <version>1.1.25</version>
     <addition>
-      <item>**Datums zoals wij ze schrijven: 27-11-2026.** In het beheer (inschrijvingen, wachtlijst, mailwachtrij, nieuwsbrieven, dashboard, hondenkaart, zelftest) en in het ledenportaal staan datums nu als dag-maand-jaar, met de tijd in Nederlandse tijd erachter waar dat hoort. Eerst stond er bijvoorbeeld 2026-11-27 10:15:00.</item>
+      <item>**Inlogcode met één klik.** In de mail met de inlogcode zijn de code en een nieuwe knop *Code invullen en inloggen* aanklikbaar: de inlogpagina opent met de code al ingevuld en logt meteen in. Dat werkt in de browser waarin je de code hebt aangevraagd; op een ander apparaat zegt de pagina dat en kun je de code gewoon overtypen. De code gaat niet mee naar de server in het adres (staat achter #), dus komt niet in logbestanden.</item>
+      <item>De code in de mail heeft nu de huisstijlkleur van de club (instelling Kleur e-mail) in plaats van vast grijsblauw.</item>
     </addition>
   </changelog>
 </changelogs>
