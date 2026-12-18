@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.62.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.62.0/webspinner-toolbox-wordpress-0.62.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.62.0",
+  "version": "0.63.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.63.0/webspinner-toolbox-wordpress-0.63.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.63.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-18",
-  "changelog": "<h4>0.62.0</h4><ul><li>Eerdere opdrachten op het klantdashboard: 10 per bladzijde met Vorige/Volgende, zoeken in je opdrachten, volgorde kiezen (nieuwste, oudste, op status) en opdrachten selecteren (ook alles op de bladzijde) en weggooien. Alleen eigen opdrachten die klaar of mislukt zijn; wat nog bezig is of op jou wacht blijft staan. Joomla en WordPress.</li><li>Knop Inspreken (microfoon) weer bij het opdrachtvak in Nieuwe opdracht op het klantdashboard (stap 3 van de wizard), Joomla en WordPress. De knop krijgt de templatekleur van de site.</li></ul>"
+  "changelog": "<h4>0.63.0</h4><ul><li>Guard kijkt een extensie, plugin of thema na vóórdat het geïnstalleerd of bijgewerkt wordt, terwijl het pakket nog in de tijdelijke map staat. Bij zekere kwaadaardige code (dezelfde grens als quarantaine, of een bekend kwaadaardig bestand) stopt de installatie: er komt niets op de site en ook een installatiescript wordt niet uitgevoerd. De beheerder ziet waarom, WebSpinner krijgt een mail (nooit de klant) en er staat een rode melding op het scherm Beveiliging. Bij verdachte maar niet zekere code gaat de installatie door, met een oranje melding en mail. Zips in een pakket (Joomla-pakketten) worden ook gelezen. Beveiligingsprogramma's (Admin Tools, Akeeba, Wordfence, de Toolbox zelf) worden alleen tegengehouden met een bekend kwaadaardig bestand. Lukt nakijken niet binnen 20 seconden, dan gaat de installatie door en kijkt de ronde van het uur het na.</li><li>Joomla: Extensies → Installeren (onInstallerBeforeInstaller), Extensies → Bijwerken, de Toolbox-koppeling en elk ander gebruik van de installer (onExtensionBeforeInstall/Update). WordPress: elke installatie en update van plugins en thema's, ook automatische updates (upgrader_source_selection).</li><li>Nieuwe instelling bij Guard: \"Extensies, plugins en thema's nakijken vóór het installeren\" (standaard aan).</li><li>Getest: 31 echte pakketten (Joomla 5.3.3, WooCommerce, Elementor, Wordfence, Yoast, Jetpack, UpdraftPlus, Astra e.a.) zonder vals alarm; op een lokale Joomla 5.3.3 en WordPress 7.2 met kwaadaardige testpakketten (tests/guardinstall-joomla.php).</li></ul>"
 }
