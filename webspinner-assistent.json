@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.61.11",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.61.11/webspinner-toolbox-wordpress-0.61.11.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.61.11",
+  "version": "0.62.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.62.0/webspinner-toolbox-wordpress-0.62.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.62.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-18",
-  "changelog": "<h4>0.61.11</h4><ul><li>Schildje \"Bewaakt door WebSpinner Guard\" onderaan de website staat niet meer standaard aan (besluit eigenaar). Aanzetten kan per site in de Guard-instellingen.</li></ul>"
+  "changelog": "<h4>0.62.0</h4><ul><li>Eerdere opdrachten op het klantdashboard: 10 per bladzijde met Vorige/Volgende, zoeken in je opdrachten, volgorde kiezen (nieuwste, oudste, op status) en opdrachten selecteren (ook alles op de bladzijde) en weggooien. Alleen eigen opdrachten die klaar of mislukt zijn; wat nog bezig is of op jou wacht blijft staan. Joomla en WordPress.</li><li>Knop Inspreken (microfoon) weer bij het opdrachtvak in Nieuwe opdracht op het klantdashboard (stap 3 van de wizard), Joomla en WordPress. De knop krijgt de templatekleur van de site.</li></ul>"
 }
