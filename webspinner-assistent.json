@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.61.7",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.61.7/webspinner-toolbox-wordpress-0.61.7.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.61.7",
+  "version": "0.61.8",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.61.8/webspinner-toolbox-wordpress-0.61.8.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.61.8",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-18",
-  "changelog": "<h4>0.61.7</h4><ul><li>Nieuwe opdracht, stap 3: het hele fotovak is nu aanklikbaar (niet alleen de knop Bestanden kiezen), je kunt foto's erin slepen en de gekozen namen staan in het vak.</li></ul>"
+  "changelog": "<h4>0.61.8</h4><ul><li>Beheermenu: Dashboard verdween nog steeds onder Componenten → Webspinner Toolbox als een onderdeel verborgen werd (bijv. de Website-wizard). Oorzaak: na ons weghalen haalde Joomla het item nog eens weg en raakte dan het eerste item. Nu zetten we alleen 'niet tonen'.</li><li>FormSpin 0.6.3: knop 'Terug naar het dashboard' op Formulieren en Inzendingen.</li></ul>"
 }
