@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.73.1",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.73.1/webspinner-toolbox-wordpress-0.73.1.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.73.1",
+  "version": "0.73.2",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.73.2/webspinner-toolbox-wordpress-0.73.2.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.73.2",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-19",
-  "changelog": "<h4>0.73.1</h4><ul><li>Guard: een onderdeel van het soort *bestand* of *bibliotheek* staat in Joomla altijd \"aan\"; daardoor zei de melding over</li></ul>"
+  "changelog": "<h4>0.73.2</h4><ul><li>WordPress op de telefoon: het menu achter de knop **Opties** klapte naar links uit en viel buiten het scherm (gemeld door de</li></ul>"
 }
