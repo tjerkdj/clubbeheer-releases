@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.66.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.66.0/webspinner-toolbox-wordpress-0.66.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.66.0",
+  "version": "0.67.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.67.0/webspinner-toolbox-wordpress-0.67.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.67.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-19",
-  "changelog": "<h4>0.66.0</h4><ul><li>**Gewone Joomla-kleuren in het beheer** (wens eigenaar): in Joomla laadt de Toolbox `media/css/joomla.css` in plaats van `huisstijl.css`. Geen crèmekleurige grond en oranje knoppen meer, maar de kleuren van Joomla (Atum); de knop Opdracht geven, Dicteren en het tabblad Nieuwe opdracht in Joomla-blauw. WordPress houdt voorlopig de huisstijl.</li><li>**Dashboard zoals het Joomla-dashboard en Admin Tools:** elke groep is een witte kaart met kop, de tegels zijn vlakke, lichte snelknoppen met het icoon boven de naam (hele tegel klikbaar). Alleen *let op* (geel) en *fout* (rood) krijgen kleur, met een balk links.</li><li>Alleen uiterlijk. Getest: `tests/huisstijl_test.php`, `tests/toolbar_test.php`; lokaal op Joomla 6.0.2 bekeken (computer en iPad).</li></ul>"
+  "changelog": "<h4>0.67.0</h4><ul><li>**Huisregels van WebSpinner in de werkregels** (wens eigenaar): de Toolbox werkt nu op elke site, in het beheer én via de koppeling in de Claude-app, volgens dezelfde afspraken als in de chat: eerst zelf kijken voordat je iets vraagt of meldt, zelf ontwerpkeuzes maken, teksten in gewone taal zonder technische uitleg, datums als 15-02-2027, hele kaarten en tegels klikbaar, parallax en sticky bij nieuwe YOOtheme-pagina's, nooit een vast jaartal in de footer, logo's en iconen als SVG, Friese teksten zelf nakijken, veiligheid voorop en bij formulieren het mailadres controleren.</li><li>Test: `tests/huisregels_test.php`.</li></ul>"
 }
