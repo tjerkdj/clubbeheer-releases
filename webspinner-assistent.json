@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.74.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.74.0/webspinner-toolbox-wordpress-0.74.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.74.0",
+  "version": "0.75.0",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.75.0/webspinner-toolbox-wordpress-0.75.0.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.75.0",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-19",
-  "changelog": "<h4>0.74.0</h4><ul><li>Klantdashboard op de website: knop **? Uitleg** rechtsboven bij elk onderdeel (en het overzicht), met in gewone taal wat je ziet, wat je kunt doen en wat wij regelen (Core\\ClientHelp; Joomla en WordPress, werkt zonder JavaScript, op de telefoon alleen het vraagteken).</li></ul>"
+  "changelog": "<h4>0.75.0</h4><ul><li>**Admin Tools Pro zelf installeren en instellen** via de koppeling (alleen Joomla; Core\\AkeebaPro, Service/JoomlaAdminTools):</li><li>`admintools_install_pro`: haalt de nieuwste passende Pro-versie bij Akeeba op met de Download ID die al op de site klaarstaat (da_site_keys of al ingevuld), installeert hem (Guard kijkt het pakket na) en vult de Download ID in. Core wordt zo Pro. De Download ID komt nergens in een antwoord of mail.</li><li>`admintools_setup`: draait de Quick Setup Wizard van Admin Tools zelf met vaste keuzes van WebSpinner (firewall, automatisch en permanent blokkeren, geen superbeheerder-login op de website, bij Pro de .htaccess-maker met http → https en HSTS; geen geheim woord, wachtwoord of IP-slot op het beheer, geen mails van Admin Tools zelf). Eerst een kopie van .htaccess; werkt de voorpagina of het beheer daarna niet, dan gaat de oude terug.</li></ul>"
 }
