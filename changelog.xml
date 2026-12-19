@@ -3,9 +3,9 @@
   <changelog>
     <element>pkg_clubbeheer</element>
     <type>package</type>
-    <version>1.1.28</version>
+    <version>1.1.29</version>
     <addition>
-      <item>**Nieuwsbrief via de Webspinner Toolbox.** De eigen nieuwsbrief van Clubspin staat uit (besluit eigenaar); de tegel</item>
+      <item>**Aanmelden voor de nieuwsbrief weer mogelijk.** In 1.1.28 verdween met de oude nieuwsbrief ook de keuze voor leden. Staat</item>
     </addition>
   </changelog>
 </changelogs>
