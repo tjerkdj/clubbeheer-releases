@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.73.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.73.0/webspinner-toolbox-wordpress-0.73.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.73.0",
+  "version": "0.73.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.73.1/webspinner-toolbox-wordpress-0.73.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.73.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-19",
-  "changelog": "<h4>0.73.0</h4><ul><li>**Guard: één melding per product.** Een pakket als BaForms (component, plugins, module, pakket) met hetzelfde lek gaf vijf</li><li>**Guard: geen vals alarm meer op afschermbestanden in uploadmappen** (gezien op devenehoeve.nl): de .htaccess van WPForms</li><li>**Beveiligingsmails zonder klik-tracking:** Guard- en andere beheermails krijgen de kopregel `X-SMTPAPI` die klik- en</li><li>**Koppeling: nieuw gereedschap `uninstall_extension`** (wens eigenaar, werken vanaf de iPad): een extensie, plugin of thema</li><li>**WordPress-beheer in de gewone WordPress-kleuren** (wens eigenaar): `wordpress.css` vervangt de oranje `huisstijl.css`.</li><li>Tests: `tests/guard_group_test.php` (nieuw), `tests/v016_test.php`, `tests/huisstijl_test.php`, `tests/guard_intel_test.php`.</li></ul>"
+  "changelog": "<h4>0.73.1</h4><ul><li>Guard: een onderdeel van het soort *bestand* of *bibliotheek* staat in Joomla altijd \"aan\"; daardoor zei de melding over</li></ul>"
 }
