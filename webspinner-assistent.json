@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.67.0",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.67.0/webspinner-toolbox-wordpress-0.67.0.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.67.0",
+  "version": "0.67.1",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.67.1/webspinner-toolbox-wordpress-0.67.1.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.67.1",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-19",
-  "changelog": "<h4>0.67.0</h4><ul><li>**Huisregels van WebSpinner in de werkregels** (wens eigenaar): de Toolbox werkt nu op elke site, in het beheer én via de koppeling in de Claude-app, volgens dezelfde afspraken als in de chat: eerst zelf kijken voordat je iets vraagt of meldt, zelf ontwerpkeuzes maken, teksten in gewone taal zonder technische uitleg, datums als 15-02-2027, hele kaarten en tegels klikbaar, parallax en sticky bij nieuwe YOOtheme-pagina's, nooit een vast jaartal in de footer, logo's en iconen als SVG, Friese teksten zelf nakijken, veiligheid voorop en bij formulieren het mailadres controleren.</li><li>Test: `tests/huisregels_test.php`.</li></ul>"
+  "changelog": "<h4>0.67.1</h4><ul><li>**Toolbox-kleuren in de opzet van het Joomla-dashboard** (wens eigenaar): de witte kaarten en vlakke tegels van 0.66.0 blijven, maar nu in het oranje en antraciet van de Webspinner Toolbox: oranje streep boven elke groep, tegels lichtoranje met oranje iconen, hoofdknoppen (Opdracht geven, Dicteren, SEO) en het tabblad Nieuwe opdracht in Toolbox-oranje. Geen crèmekleurige grond; geel en rood blijven voor *let op* en *fout*. Alleen `media/css/joomla.css`. Contrast nagerekend in `tests/huisstijl_test.php`.</li></ul>"
 }
