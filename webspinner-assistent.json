@@ -1,11 +1,11 @@
 {
   "name": "Webspinner Toolbox",
-  "version": "0.67.2",
-  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.67.2/webspinner-toolbox-wordpress-0.67.2.zip",
-  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.67.2",
+  "version": "0.67.3",
+  "package": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/download/assistent-v0.67.3/webspinner-toolbox-wordpress-0.67.3.zip",
+  "url": "https://github.com/webspinnerdesign/clubbeheer-releases/releases/tag/assistent-v0.67.3",
   "requires": "6.5",
   "requires_php": "8.1",
   "tested": "6.9",
   "date": "2026-12-19",
-  "changelog": "<h4>0.67.2</h4><ul><li>Dashboard (Joomla): tegels niet meer allemaal oranje, maar in de kleuren van het Joomla-dashboard: grijsblauw als basis,</li></ul>"
+  "changelog": "<h4>0.67.3</h4><ul><li>Dashboard (Joomla): de statuskleuren (groen, geel, rood, blauw) kwamen niet door; nu wel.</li></ul>"
 }
